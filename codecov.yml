@@ -1,0 +1,21 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+ignore:
+  - "examples/**/*"
+  - "config/**/*"
+
+coverage:
+  status:
+    project:
+      default:
+        target: 80%
+        threshold: 0%
+        flags:
+          - unittests
+    patch:
+      default:
+        target: 80%
+        threshold: 0%
+        flags:
+          - unittests
+
+comment: false
